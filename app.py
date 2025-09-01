@@ -5,6 +5,8 @@ import os
 from dotenv import load_dotenv
 import logging
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
